@@ -1,51 +1,55 @@
-### Exercise 1. Recognizing Curves from Canonical Form
+### Exercise 2. Circle by Completing the Square
 
-Recognize the curves
-
-$$
-x^2+y^2=9,
-$$
+Reduce
 
 $$
-\frac{x^2}{16}+\frac{y^2}{9}=1,
+x^2+y^2-6x+4y-3=0
 $$
 
-$$
-y^2=8x,
-$$
-
-$$
-\frac{x^2}{9}-\frac{y^2}{4}=1.
-$$
-
-For each one, identify the most important features and make a sketch. Explain which parts of the equation let you recognize the type of curve.
+to canonical form. Find the center and radius, then substitute two simple points from the circle into both forms of the equation.
 
 **Solution.**
 
-**Curve 1.** The equation $x^2+y^2=9$ describes a circle with center $(0,0)$ and radius $3$. Both squared terms have the same positive coefficient and the right-hand side is positive.
-
-**Curve 2.** The equation
+Group the terms and complete the squares:
 
 $$
-\frac{x^2}{16}+\frac{y^2}{9}=1
+(x^2-6x+9)+(y^2+4y+4)=3+9+4
 $$
 
-describes an ellipse with center $(0,0)$ and semiaxes $a=4$ along the $x$-axis and $b=3$ along the $y$-axis. The intercepts are $(\pm 4,0)$ and $(0,\pm 3)$. Both squared terms appear with a plus sign and different denominators.
-
-**Curve 3.** The equation $y^2=8x$ describes a parabola with vertex $(0,0)$. The axis of symmetry is the $x$-axis and the parabola opens to the right. Only one variable is squared.
-
-**Curve 4.** The equation
+The canonical form is
 
 $$
-\frac{x^2}{9}-\frac{y^2}{4}=1
+(x-3)^2+(y+2)^2=16
 $$
 
-describes a hyperbola with center $(0,0)$ and vertices $(\pm 3,0)$. The asymptotes are
+The center is $(3,-2)$ and the radius is $4$.
+
+**Point $(7,-2)$.**
+
+Original form:
 
 $$
-y=\pm\frac{2}{3}\,x
+7^2+(-2)^2-6\cdot 7+4\cdot(-2)-3=49+4-42-8-3=0
 $$
 
-The minus sign between the squared terms identifies a hyperbola.
+Canonical form:
 
-**Sketch.** Curve 1 is a circle through $(\pm 3,0)$ and $(0,\pm 3)$. Curve 2 is an oval through $(\pm 4,0)$ and $(0,\pm 3)$, wider than it is tall. Curve 3 is a U shape lying on its side, opening to the right, through $(2,\pm 4)$. Curve 4 has two branches, one through $(3,0)$ opening to the right and one through $(-3,0)$ opening to the left, both approaching the asymptotes.
+$$
+(7-3)^2+(-2+2)^2=16+0=16
+$$
+
+**Point $(3,2)$.**
+
+Original form:
+
+$$
+3^2+2^2-6\cdot 3+4\cdot 2-3=9+4-18+8-3=0
+$$
+
+Canonical form:
+
+$$
+(3-3)^2+(2+2)^2=0+16=16
+$$
+
+Both points satisfy both forms.
