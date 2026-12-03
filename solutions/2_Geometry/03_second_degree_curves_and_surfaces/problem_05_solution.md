@@ -27,3 +27,4 @@ $$
 For large $|x|$ the term $\frac{16}{x^2}$ is close to $0$, so $y$ is close to $\pm\frac{3}{4}\,x$. The curve approaches the asymptotes far from the center.
 
 **Sketch.** Draw the lines $y=\pm\frac34\,x$, then one branch starting at $(4,0)$ opening to the right and one branch starting at $(-4,0)$ opening to the left, both approaching the lines.
+![Sketch of the hyperbola x squared over 16 minus y squared over 9 equals 1 with its asymptotes](ex05-hyperbola.svg)
