@@ -63,3 +63,4 @@ Cross-section $y=0$: $4x^2=z^2$, so $z=\pm 2x$, two lines through the origin. Th
 Since all horizontal cross-sections are similar ellipses growing linearly with $|z|$, and the vertical cross-sections through the axis are pairs of lines, the surface is an elliptic cone with vertex at the origin.
 
 **Sketch.** Two funnels with elliptical cross-sections meeting at the origin, one opening upward and one downward. The funnels are wider along the $y$-axis than along the $x$-axis.
+![Sketch of the shifted ellipse and the elliptic cone](ex15-ellipse-and-cone.svg)
