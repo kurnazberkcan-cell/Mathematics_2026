@@ -21,3 +21,4 @@ $$
 The points are $(3,6)$ and $(3,-6)$.
 
 **Sketch.** Start at the origin, go through $(3,6)$ above and $(3,-6)$ below, and continue to the right. The curve is symmetric about the $x$-axis.
+![Sketch of the parabola y squared equals 12x](ex04-parabola.svg)
