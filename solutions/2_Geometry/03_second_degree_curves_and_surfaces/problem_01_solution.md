@@ -48,4 +48,6 @@ $$
 
 The minus sign between the squared terms identifies a hyperbola.
 
-**Sketch.** Curve 1 is a circle through $(\pm 3,0)$ and $(0,\pm 3)$. Curve 2 is an oval through $(\pm 4,0)$ and $(0,\pm 3)$, wider than it is tall. Curve 3 is a U shape lying on its side, opening to the right, through $(2,\pm 4)$. Curve 4 has two branches, one through $(3,0)$ opening to the right and one through $(-3,0)$ opening to the left, both approaching the asymptotes.
+**Sketches.**
+
+![Sketches of the circle, ellipse, parabola and hyperbola from Exercise 1](images/ex01-curves.svg)
