@@ -31,3 +31,4 @@ For each surface, describe the cross-sections $z=c$, $x=0$, and $y=0$, make a sk
 **Sketch.** The cone consists of two circular funnels meeting at the origin, one opening upward and one downward. The cylinder is an infinite round tube of radius $2$ around the $Oz$ axis.
 
 In the first equation the variable $z$ appears on the right-hand side, so the radius of each circle is $|z|$. In the second equation $z$ does not appear, so every horizontal cross-section is the same circle.
+![Sketches of the cone and the cylinder](ex14-cone-cylinder.svg)
