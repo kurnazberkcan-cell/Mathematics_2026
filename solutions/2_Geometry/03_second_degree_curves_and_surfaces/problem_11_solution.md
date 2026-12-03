@@ -43,3 +43,4 @@ $$
 The surface consists of two separate pieces, one above $z=1$ and one below $z=-1$, each shaped like a bowl.
 
 **Sketch.** The first surface is one connected tube that flares outward in both directions. The second surface is two separate bowls, one opening upward and one opening downward, with a gap between them.
+![Sketches of the one-sheet and two-sheet hyperboloids](ex11-hyperboloids.svg)
