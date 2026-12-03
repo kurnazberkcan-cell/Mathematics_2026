@@ -23,3 +23,4 @@ Intercepts with the $y$-axis ($x=0$): $y^2=9$, so $(0,\pm 3)$.
 **Sketch.** The ellipse is centered at the origin and passes through $(\pm 5,0)$ and $(0,\pm 3)$. It is wider than it is tall.
 
 The ellipse is more stretched along the $x$-axis. The larger denominator, $25$ under $x^2$, corresponds to the longer semiaxis.
+![Sketch of the ellipse x squared over 25 plus y squared over 9 equals 1](ex03-ellipse.svg)
