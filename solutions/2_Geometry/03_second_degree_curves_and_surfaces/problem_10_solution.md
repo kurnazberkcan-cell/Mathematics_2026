@@ -33,3 +33,4 @@ The surface is a bowl with its lowest point at the origin (a circular paraboloid
 The surface is a saddle (a hyperbolic paraboloid), rising along the $x$-axis and falling along the $y$-axis.
 
 **Sketch.** The first surface is a bowl. The second surface is a saddle with its center at the origin.
+![Qualitative sketches of the bowl z equals x squared plus y squared and the saddle z equals x squared minus y squared](ex10-paraboloids.svg)
