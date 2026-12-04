@@ -1,17 +1,33 @@
-## Question
+### Exercise 1. Vector Operations and Their Meaning
 
-For $u=(2,-1,3)$ and $v=(-1,4,2)$, compute $u+v$, $u-v$, and $3u-2v$; verify $(u+v)-v=u$ and explain vector addition geometrically
+For $u=(2,-1,3)$ and $v=(-1,4,2)$ compute
 
-## Solution
+$$
+u+v,\qquad u-v,\qquad 3u-2v.
+$$
 
-Vector operations are performed coordinate by coordinate:
+Then verify that $(u+v)-v=u$, and explain geometrically what adding two vectors means.
 
-$$u+v=(1,3,5),\qquad u-v=(3,-5,1),$$
+**Solution.**
 
-$$3u-2v=(6,-3,9)-(-2,8,4)=(8,-11,5).$$
+Operations are performed coordinate by coordinate:
 
-The requested check gives
+$$
+u+v=(2-1,\,-1+4,\,3+2)=(1,3,5)
+$$
 
-$$(u+v)-v=(1,3,5)-(-1,4,2)=(2,-1,3)=u.$$
+$$
+u-v=(2+1,\,-1-4,\,3-2)=(3,-5,1)
+$$
 
-Geometrically, adding vectors means placing the tail of the second vector at the head of the first; the sum is the displacement from the original tail to the final head (equivalently, the diagonal of the parallelogram).
+$$
+3u-2v=(6,-3,9)-(-2,8,4)=(8,-11,5)
+$$
+
+**Verification.**
+
+$$
+(u+v)-v=(1+1,\,3-4,\,5-2)=(2,-1,3)=u
+$$
+
+**Geometric meaning.** Place the tail of $v$ at the head of $u$. The sum $u+v$ is the vector from the tail of $u$ to the head of $v$. Equivalently, if $u$ and $v$ start at the same point, $u+v$ is the diagonal of the parallelogram built on them. Subtracting $v$ undoes the shift by $v$, which is why $(u+v)-v=u$.
