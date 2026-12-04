@@ -1,19 +1,30 @@
-## Question
+### Exercise 2. Distance as the Length of a Vector
 
-For $A=(1,2,3)$ and $B=(4,-2,6)$, construct $\overrightarrow{AB}$, compute its length and the point distance, and explain why the results agree
+The points are $A=(1,2,3)$ and $B=(4,-2,6)$.
 
-## Solution
+1. Construct $\overrightarrow{AB}$.
+2. Compute its length.
+3. Compute the distance between the points using the coordinate formula.
+4. Explain why both calculations give the same result.
 
-The displacement from $A$ to $B$ is
+**Solution.**
 
-$$\overrightarrow{AB}=B-A=(3,-4,3).$$
+**1. The vector.**
 
-Its length is
+$$
+\overrightarrow{AB}=B-A=(4-1,\,-2-2,\,6-3)=(3,-4,3)
+$$
 
-$$\|\overrightarrow{AB}\|=\sqrt{3^2+(-4)^2+3^2}=\sqrt{34}.$$
+**2. Its length.**
 
-The coordinate distance formula independently gives
+$$
+\|\overrightarrow{AB}\|=\sqrt{3^2+(-4)^2+3^2}=\sqrt{9+16+9}=\sqrt{34}
+$$
 
-$$d(A,B)=\sqrt{(4-1)^2+(-2-2)^2+(6-3)^2}=\sqrt{34}.$$
+**3. The coordinate formula.**
 
-These agree because Euclidean distance is defined as the length of the displacement vector joining the two points.
+$$
+d(A,B)=\sqrt{(4-1)^2+(-2-2)^2+(6-3)^2}=\sqrt{9+16+9}=\sqrt{34}
+$$
+
+**4. Why the results agree.** The components of $\overrightarrow{AB}$ are exactly the coordinate differences $4-1$, $-2-2$, and $6-3$. The coordinate formula squares these differences, adds them, and takes the root, which is the definition of the length of $\overrightarrow{AB}$. The distance between two points is the length of the vector joining them.
