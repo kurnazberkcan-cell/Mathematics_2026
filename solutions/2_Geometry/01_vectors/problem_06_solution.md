@@ -1,19 +1,31 @@
-## Question
+### Exercise 6. Projection and Perpendicular Component
 
-Project $u=(4,2)$ onto $v=(1,1)$, compute the residual $r$, verify $r\cdot v=0$, and explain the result geometrically.
+Find the projection of $u=(4,2)$ onto the direction $v=(1,1)$. Then compute
 
-## Solution
+$$
+r=u-\mathrm{proj}_v\,u
+$$
 
-Using the projection formula,
+and verify that $r\cdot v=0$. Explain this result geometrically.
 
-$$\operatorname{proj}_v u=\frac{u\cdot v}{v\cdot v}v=\frac{6}{2}(1,1)=(3,3).$$
+**Solution.**
 
-Thus
+The projection is
 
-$$r=u-\operatorname{proj}_v u=(4,2)-(3,3)=(1,-1),$$
+$$
+\mathrm{proj}_v\,u=\frac{u\cdot v}{v\cdot v}\,v=\frac{4+2}{1+1}\,(1,1)=3(1,1)=(3,3)
+$$
 
-and the requested calculation is
+The perpendicular component is
 
-$$r\cdot v=(1,-1)\cdot(1,1)=1-1=0.$$
+$$
+r=u-\mathrm{proj}_v\,u=(4,2)-(3,3)=(1,-1)
+$$
 
-The projection $(3,3)$ is parallel to $v$, so it is the component of $u$ in the projection direction. Subtracting this parallel component leaves the perpendicular component $r$. The zero dot product verifies geometrically that $r$ is perpendicular to the direction $v$.
+**Verification.**
+
+$$
+r\cdot v=1\cdot1+(-1)\cdot1=0
+$$
+
+**Geometric meaning.** The vector $u$ splits into a part along the direction of $v$, which is $(3,3)$, and a part perpendicular to $v$, which is $r=(1,-1)$. The vector $r$ joins the line spanned by $v$ to the head of $u$ and meets the line at a right angle, so it is the shortest such connection.
