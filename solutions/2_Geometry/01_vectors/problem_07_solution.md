@@ -1,13 +1,29 @@
-## Question
+### Exercise 7. Linear Dependence Without Heavy Computation
 
-For $u=(1,2,3)$, $v=(2,4,6)$, and $w=(0,1,1)$, identify a relation between $u,v$ and decide whether all three can be linearly independent.
+Given
 
-## Solution
+$$
+u=(1,2,3),\qquad v=(2,4,6),\qquad w=(0,1,1).
+$$
 
-Coordinate comparison immediately shows
+Identify a specific relation between $u$ and $v$, decide whether the three vectors can be linearly independent, and explain why no long calculation is needed.
 
-$$v=2u,$$
+**Solution.**
 
-or equivalently $2u-v+0w=0$. This is a nontrivial linear relation, so the set $\{u,v,w\}$ is linearly dependent regardless of $w$.
+**Relation between $u$ and $v$.** Every coordinate of $v$ is twice the corresponding coordinate of $u$:
 
-No determinant or row reduction is needed: two proportional vectors already supply a dependence relation for the whole set.
+$$
+v=2u
+$$
+
+so $u$ and $v$ are parallel.
+
+**Linear dependence.** The relation $v=2u$ can be written as
+
+$$
+2u-v+0\cdot w=0
+$$
+
+which is a combination of $u$, $v$, $w$ with coefficients $2,-1,0$, not all zero, giving the zero vector. Hence the three vectors are linearly dependent and cannot be linearly independent.
+
+**Why no long computation is needed.** As soon as two of the vectors are parallel, one of them is a multiple of the other, so the set is dependent regardless of the third vector. A determinant or a system of equations would only confirm this.
