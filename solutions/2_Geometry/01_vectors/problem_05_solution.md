@@ -1,15 +1,31 @@
-## Question
+### Exercise 5. Angle Between Vectors
 
-For $u=(1,1,0)$ and $v=(1,0,1)$, predict the angle type from the dot product, compute the angle, and compare..
+Given $u=(1,1,0)$ and $v=(1,0,1)$:
 
-## Solution
+1. Use the sign of $u\cdot v$ to predict the type of angle.
+2. Compute the angle.
+3. Compare the result with the prediction.
 
-Since
+**Solution.**
 
-$$u\cdot v=1>0,$$
+**1. Prediction.**
 
-the angle should be acute. Both norms equal $\sqrt2$, so
+$$
+u\cdot v=1\cdot1+1\cdot0+0\cdot1=1>0
+$$
 
-$$\cos\theta=\frac{u\cdot v}{\|u\|\|v\|}=\frac{1}{2}.$$
+A positive dot product means that the angle between the vectors is acute (between $0^\circ$ and $90^\circ$).
 
-Therefore $\theta=\arccos(1/2)=\pi/3=60^\circ$. This is acute, agreeing with the qualitative prediction.
+**2. Computation.** The lengths are $\|u\|=\sqrt2$ and $\|v\|=\sqrt2$, so
+
+$$
+\cos\theta=\frac{u\cdot v}{\|u\|\,\|v\|}=\frac{1}{\sqrt2\cdot\sqrt2}=\frac12
+$$
+
+Hence
+
+$$
+\theta=60^\circ=\frac\pi3
+$$
+
+**3. Comparison.** The angle $60^\circ$ is acute, which agrees with the prediction from the sign of the dot product.
