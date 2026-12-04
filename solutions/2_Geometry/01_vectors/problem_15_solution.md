@@ -1,23 +1,51 @@
-## Question
+### Exercise 15. Comparing Directions Using the Cosine of the Angle
 
-For $a=(1,2,1)$, $b=(2,4,2)$, and $c=(2,0,3)$, compute the cosine for every pair, order the pairwise angles, and explain the value for $a,b$.
+Given
 
-## Solution
+$$
+a=(1,2,1),\qquad b=(2,4,2),\qquad c=(2,0,3).
+$$
 
-For the first pair, $b=2a$, and
+For each pair, compute
 
-$$\frac{a\cdot b}{\|a\|\|b\|}=\frac{12}{\sqrt6\sqrt{24}}=1.$$
+$$
+\frac{u\cdot v}{\|u\|\,\|v\|}.
+$$
 
-This value is one because multiplying by a positive scalar changes length but not direction, so the angle between $a$ and $b$ is zero.
+Order the pairs by increasing angle between the vectors. Explain why for $a$ and $b$ the value is $1$ even though the vectors have different lengths.
 
-For the pair $a,c$,
+**Solution.**
 
-$$\frac{a\cdot c}{\|a\|\|c\|}=\frac{5}{\sqrt6\sqrt{13}}=\frac5{\sqrt{78}}.$$
+**Lengths.**
 
-For the remaining pair,
+$$
+\|a\|=\sqrt6, \qquad \|b\|=\sqrt{24}=2\sqrt6, \qquad \|c\|=\sqrt{13}
+$$
 
-$$\frac{b\cdot c}{\|b\|\|c\|}=\frac{10}{\sqrt{24}\sqrt{13}}=\frac5{\sqrt{78}}.$$
+**Pair $a,b$.**
 
-Because cosine decreases as the angle increases on $[0,\pi]$, the increasing-angle order is
+$$
+\frac{a\cdot b}{\|a\|\,\|b\|}=\frac{2+8+2}{\sqrt6\cdot2\sqrt6}=\frac{12}{12}=1
+$$
 
-$$(a,b)\quad\text{first},\qquad (a,c)=(b,c)\quad\text{tied afterward}.$$
+**Pair $a,c$.**
+
+$$
+\frac{a\cdot c}{\|a\|\,\|c\|}=\frac{2+0+3}{\sqrt6\,\sqrt{13}}=\frac5{\sqrt{78}}\approx0.566
+$$
+
+**Pair $b,c$.**
+
+$$
+\frac{b\cdot c}{\|b\|\,\|c\|}=\frac{4+0+6}{2\sqrt6\,\sqrt{13}}=\frac5{\sqrt{78}}\approx0.566
+$$
+
+**Order by angle.** On $[0^\circ,180^\circ]$ the cosine is decreasing, so a larger cosine means a smaller angle. The angles are
+
+$$
+\angle(a,b)=0^\circ, \qquad \angle(a,c)=\angle(b,c)=\arccos\frac5{\sqrt{78}}\approx55.5^\circ
+$$
+
+So the order by increasing angle is: first the pair $a,b$, then the pairs $a,c$ and $b,c$, which have equal angles.
+
+**Why the value is $1$ for $a,b$.** We have $b=2a$, so the two vectors have the same direction and orientation, and the angle between them is $0^\circ$. The quantity $\frac{u\cdot v}{\|u\|\,\|v\|}$ is the dot product of the two unit vectors $\frac{u}{\|u\|}$ and $\frac{v}{\|v\|}$, so it depends only on the directions and not on the lengths. Scaling a vector changes both the dot product and the norm by the same factor, which cancels. For the same reason $a$ and $b$ give the same value with $c$.
