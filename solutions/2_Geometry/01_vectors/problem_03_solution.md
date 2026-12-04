@@ -1,19 +1,31 @@
-## Question
+### Exercise 3. Vector Normalization
 
-Normalize $v=(3,4)$, check the unit length, reconstruct $v$, and explain what normalization changes.
+For $v=(3,4)$ find a unit vector $e$ with the same direction and orientation. Check that $\|e\|=1$, reconstruct $v$ in the form $v=\|v\|e$, and explain what changes during normalization and what remains unchanged.
 
-## Solution
+**Solution.**
 
-First, $\|v\|=\sqrt{3^2+4^2}=5$. Dividing by this positive length gives the unit vector
+The length of $v$ is
 
-$$e=\frac{v}{\|v\|}=\left(\frac35,\frac45\right).$$
+$$
+\|v\|=\sqrt{3^2+4^2}=5
+$$
 
-Indeed,
+The unit vector is
 
-$$\|e\|=\sqrt{\frac9{25}+\frac{16}{25}}=1,$$
+$$
+e=\frac{v}{\|v\|}=\left(\frac35,\frac45\right)
+$$
 
-and reconstruction yields
+**Check of the length.**
 
-$$\|v\|e=5\left(\frac35,\frac45\right)=(3,4)=v.$$
+$$
+\|e\|=\sqrt{\frac9{25}+\frac{16}{25}}=\sqrt1=1
+$$
 
-Normalization changes the length to one while preserving the direction and orientation because division is by the positive scalar $5$.
+**Reconstruction.**
+
+$$
+\|v\|\,e=5\left(\frac35,\frac45\right)=(3,4)=v
+$$
+
+**What changes and what stays.** Normalization changes the length: it becomes $1$. The direction and orientation do not change, since $e$ is a positive multiple of $v$. Every nonzero vector is its length times the unit vector pointing in its direction.
