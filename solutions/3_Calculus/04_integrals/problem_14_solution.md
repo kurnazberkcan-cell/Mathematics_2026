@@ -46,4 +46,4 @@ $$
 
 **Geometric verification.** The region over $[-1,1]$ is a right triangle with base $2$ and height $2$, with area $\frac12\cdot2\cdot2=2$. The region over $[1,3]$ is a rectangle with width $2$ and height $2$, with area $4$. The total area is $2+4=6$, which agrees with the computation.
 
-**Sketch.** [Open the sketch of the piecewise function](int14-piecewise.svg)
+[Sketch](files/int14-piecewise.svg)
