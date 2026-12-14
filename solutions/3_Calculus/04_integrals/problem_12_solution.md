@@ -32,4 +32,4 @@ $$
 
 **Explanation of the difference.** For an odd function the contributions from the left and from the right cancel, because the part below the axis is counted negatively. For $|x|$ the absolute value reflects the part below the axis to above it, so the two contributions have the same sign and add up.
 
-**Sketch.** solutions/3_Calculus/04_integrals/files/int12-symmetry.svg
+**Sketch.** /int12-symmetry.svg
