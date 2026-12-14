@@ -67,7 +67,7 @@ Check of the budget: $600\cdot25+500\cdot30=15000+15000=30000$.
 
 **Interpretation.** The room with the largest area has the two perpendicular sides $25\,\mathrm{m}$ long and the side along the wall $30\,\mathrm{m}$ long. Its area is $750\,\mathrm{m}^2$. At the optimum the budget is split equally: $15\,000\ \mathrm{PLN}$ for the two perpendicular sides and $15\,000\ \mathrm{PLN}$ for the parallel side.
 
-**Graph of the objective function.** [Open the graph of A(x)](app12-objective.svg)
+**Graph of the objective function.** ![Objective function graph](files/app12-objective.svg)
 
 **Numerical verification (computed after the analytical solution).**
 
